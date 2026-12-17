@@ -31,6 +31,7 @@ static const char* _testcase_dirs[] =
     "test/testcases/invalid_default_octave_4",
     "test/testcases/invalid_option_format",
     "test/testcases/invalid_octave0_note",
+    "test/testcases/invalid_octave8_note",
     "test/testcases/invalid_default_vibrato_freq",
     "test/testcases/invalid_default_vibrato_var",
     "test/testcases/invalid_note_vibrato_freq",

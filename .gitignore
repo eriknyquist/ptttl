@@ -1,3 +1,6 @@
 doc/build/*
 *.pyc
+*.o
 c_implementation/afl_findings/*
+c_implementation/fuzz_testing/afl_findings/*
+.claude-tmp/*

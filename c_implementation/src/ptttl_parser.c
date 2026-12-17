@@ -193,6 +193,17 @@ static int _note_name_to_number(ptttl_parser_t *parser, note_pitch_e note, unsig
 
         result = (uint32_t) (note - NOTE_A);
     }
+    else if (octave == NOTE_OCTAVE_MAX)
+    {
+        // Highest key on the piano is C8, octave 8 has no other notes
+        if (note != NOTE_C)
+        {
+            ERROR(parser, "Invalid musical note for octave 8");
+            return -1;
+        }
+
+        result = (uint32_t) _octave_starts[octave];
+    }
     else
     {
         result = (uint32_t) (_octave_starts[octave] + (uint32_t) note);
